@@ -1,8 +1,11 @@
 <div align="center">
   <h1>Dayron Rojas</h1>
   <p><strong>Applied AI &amp; full-stack developer · Founder of Wasik</strong></p>
-  <p>I build software that connects agents, data and real user workflows.</p>
-  </div>
+</div>
+
+I build web products end to end, with a focus on backend systems and applied AI. I’m drawn to problems where the details matter in production, like keeping a rental balance correct when two people record payments at once, or turning a giveaway recording into results people can search.
+
+My work spans agent workflows, data ingestion, and transactional APIs. In Vokai, I use an agent to select vocabulary and keep the source-text checks in code. Across projects, I use tests and reproducible examples to check behavior when the input is messy, the context is incomplete, or requests arrive at the same time.
 
 ## Selected projects
 
