@@ -3,9 +3,9 @@
   <p><strong>Applied AI &amp; full-stack developer · Founder of Wasik</strong></p>
 </div>
 
-I build web products end to end, with a focus on backend systems and applied AI. I’m drawn to problems where the details matter in production, like keeping a rental balance correct when two people record payments at once, or turning a giveaway recording into results people can search.
+I build web products and design the **agent harnesses** I use to develop them. Each project gets its own setup, with instructions, tools, and checks tailored to its stack. Within a project, I tune the workflow to the feature I’m building and define what I’ll verify before merging.
 
-My work spans agent workflows, data ingestion, and transactional APIs. In Vokai, I use an agent to select vocabulary and keep the source-text checks in code. Across projects, I use tests and reproducible examples to check behavior when the input is messy, the context is incomplete, or requests arrive at the same time.
+I orchestrate **Claude, Codex, and Gemini through Deska**. In Wasik, the workflow might start by reproducing a payment issue and end with a concurrency test against isolated PostgreSQL. In Vokai, it might start with a change to the generation pipeline and end by checking that each quote still points to the exact source text. I track changes in Git so I can review the diff alongside the evidence.
 
 ## Selected projects
 
